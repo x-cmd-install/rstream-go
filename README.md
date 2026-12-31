@@ -42,18 +42,18 @@ Total: **162,350** lines of code across **698** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 81 · **Merged PRs**: 240 · **Open PRs**: 6 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 782
+- **Releases**: 81 · **Merged PRs**: 240 · **Open PRs**: 10 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 782
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 5 | 47 | 6 | 0 | 0 | 0 |
-| last60d | 2026-10-31 | 7 | 73 | 6 | 0 | 0 | 0 |
-| 90d | 2026-10-01 | 16 | 112 | 6 | 0 | 0 | 0 |
-| last180d | 2026-07-03 | 45 | 199 | 6 | 0 | 0 | 0 |
-| 360d | 2026-01-04 | 78 | 237 | 6 | 0 | 0 | 0 |
-| last720d | 2025-01-09 | 81 | 240 | 6 | 0 | 0 | 782 |
+| 30d | 2026-12-01 | 5 | 47 | 10 | 0 | 0 | 88 |
+| last60d | 2026-11-01 | 7 | 73 | 10 | 0 | 0 | 167 |
+| 90d | 2026-10-02 | 16 | 112 | 10 | 0 | 0 | 219 |
+| last180d | 2026-07-04 | 45 | 199 | 10 | 0 | 0 | 433 |
+| 360d | 2026-01-05 | 78 | 237 | 10 | 0 | 0 | 549 |
+| last720d | 2025-01-10 | 81 | 240 | 10 | 0 | 0 | 782 |
 
 ## Release assets
 
@@ -73,4 +73,4 @@ Install metadata for rstream-go lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T08:13:59Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T07:36:56Z._
