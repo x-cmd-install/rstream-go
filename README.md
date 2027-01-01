@@ -48,12 +48,12 @@ Total: **162,350** lines of code across **698** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 5 | 47 | 10 | 0 | 0 | 88 |
-| last60d | 2026-11-01 | 7 | 73 | 10 | 0 | 0 | 167 |
-| 90d | 2026-10-02 | 16 | 112 | 10 | 0 | 0 | 219 |
-| last180d | 2026-07-04 | 45 | 199 | 10 | 0 | 0 | 433 |
-| 360d | 2026-01-05 | 78 | 237 | 10 | 0 | 0 | 549 |
-| last720d | 2025-01-10 | 81 | 240 | 10 | 0 | 0 | 782 |
+| 30d | 2026-12-02 | 5 | 47 | 10 | 0 | 0 | 88 |
+| last60d | 2026-11-02 | 7 | 73 | 10 | 0 | 0 | 167 |
+| 90d | 2026-10-03 | 16 | 112 | 10 | 0 | 0 | 219 |
+| last180d | 2026-07-05 | 45 | 199 | 10 | 0 | 0 | 433 |
+| 360d | 2026-01-06 | 78 | 237 | 10 | 0 | 0 | 549 |
+| last720d | 2025-01-11 | 81 | 240 | 10 | 0 | 0 | 782 |
 
 ## Release assets
 
@@ -73,4 +73,4 @@ Install metadata for rstream-go lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T07:36:56Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T07:55:10Z._
